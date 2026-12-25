@@ -1,148 +1,137 @@
+<div align="center">
+
 # 🎓 Smart Attendance Automation System
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SMART-ATTENDANCE-blue?style=for-the-badge" alt="Smart Attendance" />
-  <img src="https://img.shields.io/badge/TELEGRAM-BOT-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot" />
-  <img src="https://img.shields.io/badge/AUTOMATION-GITHUB%20ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+**Automated attendance monitoring through Telegram**
 
-<p align="center">
-  <b>Smart Attendance. Simple Access. Automated Experience.</b>
-  <br />
-  A Telegram-based attendance monitoring and automation project.
-</p>
+<a href="https://telegram.org/">
+  <img src="https://cdn.simpleicons.org/telegram/26A5E4" height="48" alt="Telegram">
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/Abhilash-nallam/TELEGRAM-ATTENDANCE">
+  <img src="https://cdn.simpleicons.org/github/181717" height="48" alt="GitHub">
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/features/actions">
+  <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="48" alt="GitHub Actions">
+</a>
+&nbsp;&nbsp;
+<a href="https://render.com/">
+  <img src="https://cdn.simpleicons.org/render/000000" height="48" alt="Render">
+</a>
+
+<br>
+
+<img src="assets/telegram-attendance-bot.svg" alt="Telegram attendance bot illustration" width="520">
+
+</div>
+
+<div align="center">
+
+![Telegram Bot](https://img.shields.io/badge/Telegram-Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Render](https://img.shields.io/badge/Render-Deployment-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+
+</div>
 
 ---
 
-## 📌 About the Project
+## 📌 Overview
 
-**Smart Attendance Automation System** is designed to simplify student attendance monitoring through Telegram.
+**Smart Attendance Automation System** uses Telegram as a simple interface for attendance information and GitHub Actions to automate project workflows.
 
-The system connects Telegram bot interactions with backend processing and a configured attendance data source. Students can access their attendance information through simple bot commands.
+The bot connects user commands, backend processing, and a configured attendance data source to deliver fast, clear responses.
 
-The project combines automation, backend development, API communication, and messaging technology to provide a convenient attendance-checking experience.
+## ✨ Key Features
 
-## ✨ Features
+| Feature | Description |
+|:---|:---|
+| 🤖 **Telegram Interface** | Access attendance services directly from Telegram |
+| 📊 **Attendance Monitoring** | Check and review attendance information |
+| ⚡ **Automated Processing** | Reduce repetitive manual attendance checks |
+| 💬 **Simple Commands** | Use a clear command-based bot experience |
+| 🔄 **Data Integration** | Connect to the configured attendance source |
+| 🛠️ **Workflow Automation** | Automate tasks with GitHub Actions |
+| 🔐 **Controlled Access** | Use configured restrictions and secure credentials |
 
-| Icon | Feature | Description |
-|:---:|---|---|
-| 🤖 | Telegram Bot | Interact with the attendance system through Telegram. |
-| 📊 | Attendance Monitoring | Retrieve and display attendance information. |
-| ⚡ | Automated Processing | Reduce repetitive manual attendance checks. |
-| 💬 | Command Interface | Use simple Telegram commands. |
-| 🔄 | Data Integration | Connect with the configured attendance source. |
-| 🛠️ | Workflow Automation | Support automated execution through GitHub Actions. |
-| 🔐 | Access Control | Apply configured user access restrictions. |
+## 🤖 Bot Commands
 
-## 🤖 Telegram Commands
+| Command | Purpose |
+|:---|:---|
+| `/start` | Start the bot and open attendance services |
+| `/help` | Show available commands and usage |
 
-| Command | Description |
-|---|---|
-| `/start` | Start the bot and access attendance services. |
-| `/help` | Display available commands and instructions. |
+> Commands should be updated here whenever new bot features are added.
 
-## 🏗️ System Architecture
+## 🏗️ How It Works
 
-```text
-             👨‍🎓 STUDENT
-                  |
-                  ▼
-            📱 TELEGRAM
-                  |
-                  ▼
-            🤖 TELEGRAM BOT
-                  |
-                  ▼
-           ⚙️ COMMAND HANDLER
-                  |
-                  ▼
-          🔄 BACKEND PROCESSING
-                  |
-                  ▼
-       🌐 ATTENDANCE DATA SOURCE
-                  |
-                  ▼
-          📊 ATTENDANCE RESULTS
-                  |
-                  ▼
-          💬 TELEGRAM RESPONSE
-                  |
-                  ▼
-             👨‍🎓 STUDENT
+```mermaid
+flowchart LR
+    A[Student] --> B[Telegram]
+    B --> C[Telegram Bot]
+    C --> D[Command Handler]
+    D --> E[Backend Processing]
+    E --> F[Attendance Data Source]
+    F --> G[Formatted Attendance Result]
+    G --> B
 ```
 
-## 🔄 How It Works
+**Request flow:**
 
-1. **Start:** The student opens the Telegram bot.
-2. **Request:** The student sends an available command.
-3. **Processing:** The backend processes the request.
-4. **Retrieval:** Attendance information is obtained from the configured source.
-5. **Response:** The bot formats and delivers the attendance information through Telegram.
+1. The student opens the Telegram bot.
+2. The student sends a supported command.
+3. The command handler validates the request.
+4. The backend retrieves attendance data.
+5. The bot sends the formatted result back to the student.
 
 ## ⚙️ Technology Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Telegram%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram API" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+| Technology | Use |
+|:---|:---|
+| <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="24"> **Telegram Bot API** | Messaging and command handling |
+| <img src="https://cdn.simpleicons.org/php/777BB4" width="24"> **PHP** | Backend and request processing |
+| <img src="https://cdn.simpleicons.org/github/181717" width="24"> **GitHub** | Source control and collaboration |
+| <img src="https://cdn.simpleicons.org/githubactions/2088FF" width="24"> **GitHub Actions** | Automated workflows |
+| <img src="https://cdn.simpleicons.org/render/46E3B7" width="24"> **Render** | Optional deployment platform |
 
-- **PHP:** Backend logic and request processing.
-- **Telegram Bot API:** Telegram communication and command handling.
-- **GitHub:** Source-code management and version control.
-- **GitHub Actions:** Workflow automation.
-- **Attendance Data Source:** Provides attendance information.
+## 🔄 Automation Workflow
 
-## 🚀 Automation Workflow
-
-The automation workflow can be configured to execute backend tasks and connect attendance processing with Telegram.
-
-```text
-       GITHUB REPOSITORY
-                |
-                ▼
-         GITHUB ACTIONS
-                |
-                ▼
-        WORKFLOW EXECUTION
-                |
-                ▼
-       ATTENDANCE PROCESSING
-                |
-                ▼
-        TELEGRAM INTEGRATION
-                |
-                ▼
-        AUTOMATED RESPONSE
+```mermaid
+flowchart LR
+    A[GitHub Repository] --> B[GitHub Actions]
+    B --> C[Execute Workflow]
+    C --> D[Process Attendance]
+    D --> E[Telegram API]
+    E --> F[Automated Response]
 ```
 
-## 🔐 Security
+## 🚀 Deployment
 
+The project can be deployed on **Render** and connected to Telegram using a bot token and webhook or polling configuration.
+
+Configure the required environment variables in the deployment platform before starting the service.
+
+> Never add bot tokens, passwords, API keys, or private credentials directly to source code.
+
+## 🔐 Security Guidelines
+
+- Store all sensitive values in GitHub Secrets or platform environment variables.
 - Keep Telegram bot tokens private.
-- Use GitHub Secrets for sensitive credentials.
-- Validate incoming user requests.
-- Apply appropriate access restrictions.
-- Never commit passwords, tokens, or API keys to the repository.
-
-## 🎯 Project Objectives
-
-- Make attendance checking easier for students.
-- Reduce repetitive manual operations.
-- Provide convenient attendance access through Telegram.
-- Explore practical automation and API integration.
-- Develop a maintainable attendance monitoring solution.
+- Validate every incoming bot request.
+- Restrict access according to project requirements.
+- Avoid logging sensitive user or credential information.
+- Review dependencies and workflows regularly.
 
 ## 📂 Repository
 
-<p align="center">
-  <a href="https://github.com/Abhilash-nallam/TELEGRAM-ATTENDANCE">
-    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="View GitHub Repository" />
-  </a>
-</p>
+<div align="center">
+
+[![View Repository](https://img.shields.io/badge/View%20Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhilash-nallam/TELEGRAM-ATTENDANCE)
+
+</div>
 
 **Repository:** `Abhilash-nallam/TELEGRAM-ATTENDANCE`
-
 **Default branch:** `main`
 
 ## 📜 Disclaimer
@@ -151,10 +140,12 @@ This project is intended for educational and student convenience purposes. Atten
 
 ---
 
-<p align="center">
-  <b>🎓 SMART ATTENDANCE AUTOMATION SYSTEM</b>
-  <br />
-  <i>Smarter Monitoring • Faster Access • Automated Experience</i>
-  <br /><br />
-  Made with ❤️
-</p>
+<div align="center">
+
+### 🎓 Smart Attendance Automation System
+
+*Smarter monitoring • Faster access • Automated experience*
+
+Made with ❤️ for attendance automation
+
+</div>
