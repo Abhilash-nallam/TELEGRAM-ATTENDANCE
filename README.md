@@ -1,162 +1,160 @@
 # 🎓 Smart Attendance Automation System
 
-\<p align="center">   \<b>Smart Attendance. Simple Access. Automated Experience.\</b>\<br/>   An automated attendance monitoring and reporting system powered by Telegram Bot and GitHub Actions. \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SMART-ATTENDANCE-blue?style=for-the-badge" alt="Smart Attendance" />
+  <img src="https://img.shields.io/badge/TELEGRAM-BOT-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot" />
+  <img src="https://img.shields.io/badge/AUTOMATION-GITHUB%20ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Platform-Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Automation-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/Automation-GitHub%20Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Backend-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/Backend-PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Project-Attendance%20Automation-success?style=for-the-badge](https://img.shields.io/badge/Project-Attendance%20Automation-success?style=for-the-badge)" /> \</p>
+<p align="center">
+  <b>Smart Attendance. Simple Access. Automated Experience.</b>
+  <br />
+  A Telegram-based attendance monitoring and automation project.
+</p>
 
 ---
 
 ## 📌 About the Project
 
-**Smart Attendance Automation System** is an automated attendance monitoring and reporting solution designed to make student attendance information easily accessible.
+**Smart Attendance Automation System** is designed to simplify student attendance monitoring through Telegram.
 
-The system integrates Telegram Bot functionality with backend processing and an attendance data source. Students can request their attendance information directly through Telegram without repeatedly visiting the attendance portal.
+The system connects Telegram bot interactions with backend processing and a configured attendance data source. Students can access their attendance information through simple bot commands.
 
-The project explores practical automation, API integration, backend development, and scheduled workflow execution.
+The project combines automation, backend development, API communication, and messaging technology to provide a convenient attendance-checking experience.
 
-## ✨ Key Features
+## ✨ Features
 
-| Feature                    | Description                                                  |
-| -------------------------- | ------------------------------------------------------------ |
-| 🤖 Telegram Integration    | Access attendance services through Telegram.                 |
-| ⚡ Automated Processing     | Automates attendance retrieval and response generation.      |
-| 📊 Attendance Monitoring   | Provides available student attendance information.           |
-| 💬 Command-Based Interface | Simple commands for interacting with the bot.                |
-| 🔄 Data Retrieval          | Retrieves information from the configured attendance source. |
-| 🛠️ GitHub Actions         | Supports workflow automation and scheduled execution.        |
-| 🔐 Access Management       | Supports configured student access restrictions.             |
+| Icon | Feature | Description |
+|:---:|---|---|
+| 🤖 | Telegram Bot | Interact with the attendance system through Telegram. |
+| 📊 | Attendance Monitoring | Retrieve and display attendance information. |
+| ⚡ | Automated Processing | Reduce repetitive manual attendance checks. |
+| 💬 | Command Interface | Use simple Telegram commands. |
+| 🔄 | Data Integration | Connect with the configured attendance source. |
+| 🛠️ | Workflow Automation | Support automated execution through GitHub Actions. |
+| 🔐 | Access Control | Apply configured user access restrictions. |
+
+## 🤖 Telegram Commands
+
+| Command | Description |
+|---|---|
+| `/start` | Start the bot and access attendance services. |
+| `/help` | Display available commands and instructions. |
 
 ## 🏗️ System Architecture
 
 ```text
-              👨‍🎓 STUDENT
-                   |
-                   ▼
-             📱 TELEGRAM BOT
-                   |
-                   ▼
-             ⚙️ COMMAND HANDLER
-                   |
-                   ▼
-           🔄 BACKEND PROCESSING
-                   |
-                   ▼
-        🌐 ATTENDANCE DATA SOURCE
-                   |
-                   ▼
-            📊 DATA PROCESSING
-                   |
-                   ▼
-            💬 TELEGRAM RESPONSE
-                   |
-                   ▼
-              👨‍🎓 STUDENT
+             👨‍🎓 STUDENT
+                  |
+                  ▼
+            📱 TELEGRAM
+                  |
+                  ▼
+            🤖 TELEGRAM BOT
+                  |
+                  ▼
+           ⚙️ COMMAND HANDLER
+                  |
+                  ▼
+          🔄 BACKEND PROCESSING
+                  |
+                  ▼
+       🌐 ATTENDANCE DATA SOURCE
+                  |
+                  ▼
+          📊 ATTENDANCE RESULTS
+                  |
+                  ▼
+          💬 TELEGRAM RESPONSE
+                  |
+                  ▼
+             👨‍🎓 STUDENT
 ```
 
-## 🔍 How It Works
+## 🔄 How It Works
 
-1. **User Interaction:** A student sends a command to the Telegram bot.
-2. **Command Processing:** The bot identifies and processes the requested operation.
-3. **Attendance Retrieval:** The backend communicates with the configured attendance source.
-4. **Data Processing:** Retrieved attendance information is prepared in a readable format.
-5. **Response Delivery:** The processed information is delivered to the student through Telegram.
+1. **Start:** The student opens the Telegram bot.
+2. **Request:** The student sends an available command.
+3. **Processing:** The backend processes the request.
+4. **Retrieval:** Attendance information is obtained from the configured source.
+5. **Response:** The bot formats and delivers the attendance information through Telegram.
 
-## 🤖 Telegram Bot Commands
+## ⚙️ Technology Stack
 
-| Command  | Function                                      |
-| -------- | --------------------------------------------- |
-| `/start` | Start the bot and access attendance services. |
-| `/help`  | Display available commands and instructions.  |
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Telegram%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram API" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
-> Additional commands and functionality depend on the application configuration.
+- **PHP:** Backend logic and request processing.
+- **Telegram Bot API:** Telegram communication and command handling.
+- **GitHub:** Source-code management and version control.
+- **GitHub Actions:** Workflow automation.
+- **Attendance Data Source:** Provides attendance information.
 
-## ⚙️ Technologies Used
+## 🚀 Automation Workflow
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,github,githubactions,html,css](https://skillicons.dev/icons?i=php,github,githubactions,html,css)" />
-\</p>
-
-- **PHP** – Backend application logic.
-- **Telegram Bot API** – Bot communication and command handling.
-- **GitHub** – Version control and source-code hosting.
-- **GitHub Actions** – Workflow automation.
-- **Attendance API / Website** – Attendance information source.
-
-## 🔄 Automation Workflow
-
-GitHub Actions can execute configured workflows for automated tasks such as backend execution and attendance processing.
+The automation workflow can be configured to execute backend tasks and connect attendance processing with Telegram.
 
 ```text
-       GitHub Repository
-               |
-               ▼
-        GitHub Actions
-               |
-               ▼
-      Execute Workflow
-               |
-               ▼
-      Attendance Retrieval
-               |
-               ▼
-      Process Attendance
-               |
-               ▼
-       Telegram Integration
-               |
-               ▼
-        Student Receives Data
+       GITHUB REPOSITORY
+                |
+                ▼
+         GITHUB ACTIONS
+                |
+                ▼
+        WORKFLOW EXECUTION
+                |
+                ▼
+       ATTENDANCE PROCESSING
+                |
+                ▼
+        TELEGRAM INTEGRATION
+                |
+                ▼
+        AUTOMATED RESPONSE
 ```
 
-## 🔐 Security & Access Management
+## 🔐 Security
 
-Security and access control are important parts of the system.
-
-- Store Telegram bot tokens in protected environment variables or GitHub Secrets.
-- Never expose API credentials in public repositories.
-- Validate user requests before processing.
-- Apply configured student access restrictions.
-- Protect administrative operations from unauthorized access.
+- Keep Telegram bot tokens private.
+- Use GitHub Secrets for sensitive credentials.
+- Validate incoming user requests.
+- Apply appropriate access restrictions.
+- Never commit passwords, tokens, or API keys to the repository.
 
 ## 🎯 Project Objectives
 
-- Simplify student attendance checking.
-- Reduce repetitive manual attendance lookups.
+- Make attendance checking easier for students.
+- Reduce repetitive manual operations.
 - Provide convenient attendance access through Telegram.
-- Automate backend attendance processing.
-- Explore real-world API and workflow integration.
-- Build a maintainable and extensible automation system.
+- Explore practical automation and API integration.
+- Develop a maintainable attendance monitoring solution.
 
-## 📂 Repository Information
+## 📂 Repository
 
-**Repository:** [github.com/anilpitta2001-dev/attend](https://github.com/anilpitta2001-dev/attend)
+<p align="center">
+  <a href="https://github.com/Abhilash-nallam/TELEGRAM-ATTENDANCE">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github" alt="View GitHub Repository" />
+  </a>
+</p>
 
-**Development Branch:** `v3-old`
+**Repository:** `Abhilash-nallam/TELEGRAM-ATTENDANCE`
 
-## 👨‍💻 Development
-
-This project demonstrates practical implementation of:
-
-- Backend development
-- Telegram Bot integration
-- API communication
-- Workflow automation
-- Access management
-- Automated information delivery
-
-Suggestions and improvements are welcome.
+**Default branch:** `main`
 
 ## 📜 Disclaimer
 
-This project is intended for educational and student convenience purposes. Attendance information is retrieved from the configured data source. Users should comply with their institution's policies and applicable access permissions.
+This project is intended for educational and student convenience purposes. Attendance data access depends on the configured source and applicable institutional permissions.
 
 ---
 
-\<p align="center">
-&#x20; \<b>🎓 SMART ATTENDANCE AUTOMATION SYSTEM\</b>\<br/>
-&#x20; \<i>Smarter Monitoring • Faster Access • Automated Reporting\</i>
-\</p>
-
-\<p align="center">
-&#x20; Made with ❤️ for smarter student services.
-\</p>
+<p align="center">
+  <b>🎓 SMART ATTENDANCE AUTOMATION SYSTEM</b>
+  <br />
+  <i>Smarter Monitoring • Faster Access • Automated Experience</i>
+  <br /><br />
+  Made with ❤️
+</p>
